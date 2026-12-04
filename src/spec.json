@@ -1,0 +1,507 @@
+{
+  "title": "Gestione delle richieste scolastiche e dei pagamenti",
+  "description": "Servizio per presentare e seguire le richieste di mensa e trasporto scolastico, consultare le tariffe e verificare accertamenti e pagamenti. Include modelli di istanza e sollecito con dati di fantasia.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste di mensa e trasporto",
+      "description": "Bacheca delle richieste, dal controllo iniziale all'attivazione del servizio.",
+      "metrics": [
+        {
+          "label": "Richieste totali",
+          "value": "8"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        },
+        {
+          "label": "In attesa di pagamento",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio",
+        "Stato",
+        "Tariffa annua",
+        "Esito pagamento"
+      ],
+      "rows": [
+        [
+          "RS-26041",
+          "Mensa",
+          "Da verificare",
+          "€ 420,00",
+          "Non avviato"
+        ],
+        [
+          "RS-26042",
+          "Trasporto",
+          "In integrazione",
+          "€ 360,00",
+          "Non avviato"
+        ],
+        [
+          "RS-26043",
+          "Mensa",
+          "In attesa di pagamento",
+          "€ 420,00",
+          "Da pagare"
+        ],
+        [
+          "RS-26044",
+          "Trasporto",
+          "Accertata",
+          "€ 360,00",
+          "Da pagare"
+        ],
+        [
+          "RS-26045",
+          "Mensa",
+          "Pagamento verificato",
+          "€ 420,00",
+          "Pagato"
+        ],
+        [
+          "RS-26046",
+          "Trasporto",
+          "Attiva",
+          "€ 360,00",
+          "Pagato"
+        ],
+        [
+          "RS-26047",
+          "Mensa",
+          "In attesa di pagamento",
+          "€ 420,00",
+          "Da pagare"
+        ],
+        [
+          "RS-26048",
+          "Trasporto",
+          "Da verificare",
+          "€ 360,00",
+          "Non avviato"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio",
+        "Stato",
+        "Tariffa annua",
+        "Esito pagamento"
+      ]
+    },
+    {
+      "id": "tariffe",
+      "title": "Tariffe dei servizi",
+      "description": "Consultazione delle tariffe di mensa e trasporto e dei criteri applicati agli esempi.",
+      "metrics": [
+        {
+          "label": "Servizi tariffati",
+          "value": "2"
+        },
+        {
+          "label": "Fasce mensa",
+          "value": "3"
+        },
+        {
+          "label": "Tariffa trasporto",
+          "value": "€ 360,00"
+        }
+      ],
+      "columns": [
+        "Servizio",
+        "Fascia",
+        "Criterio",
+        "Importo",
+        "Periodicità"
+      ],
+      "rows": [
+        [
+          "Mensa",
+          "Agevolata",
+          "ISEE fino a € 8.000",
+          "€ 1,80",
+          "Per pasto"
+        ],
+        [
+          "Mensa",
+          "Intermedia",
+          "ISEE da € 8.001 a € 18.000",
+          "€ 3,20",
+          "Per pasto"
+        ],
+        [
+          "Mensa",
+          "Ordinaria",
+          "ISEE oltre € 18.000 o non dichiarato",
+          "€ 4,20",
+          "Per pasto"
+        ],
+        [
+          "Trasporto",
+          "Unica",
+          "Percorso standard",
+          "€ 360,00",
+          "Annuale"
+        ],
+        [
+          "Trasporto",
+          "Unica",
+          "Secondo figlio sullo stesso percorso",
+          "€ 300,00",
+          "Annuale"
+        ],
+        [
+          "Mensa",
+          "Agevolata",
+          "Esempio: 20 pasti nel mese",
+          "€ 36,00",
+          "Mensile"
+        ],
+        [
+          "Mensa",
+          "Intermedia",
+          "Esempio: 20 pasti nel mese",
+          "€ 64,00",
+          "Mensile"
+        ],
+        [
+          "Trasporto",
+          "Unica",
+          "Pagamento suddiviso in due rate",
+          "€ 180,00",
+          "Semestrale"
+        ]
+      ],
+      "form": [
+        "Servizio",
+        "Fascia",
+        "Criterio",
+        "Importo",
+        "Periodicità"
+      ]
+    },
+    {
+      "id": "accertamenti-pagamenti",
+      "title": "Accertamenti e pagamenti",
+      "description": "Verifica degli importi accertati e dello stato dei pagamenti tramite il sistema di pagamento indicato come paPA nel flusso di esempio.",
+      "metrics": [
+        {
+          "label": "Accertamenti registrati",
+          "value": "8"
+        },
+        {
+          "label": "Da pagare",
+          "value": "3"
+        },
+        {
+          "label": "Pagati",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio",
+        "Importo accertato",
+        "Data accertamento",
+        "Stato pagamento",
+        "Fascia ISEE",
+        "Agevolazione ISEE",
+        "Importo stanziato"
+      ],
+      "rows": [
+        [
+          "RS-26041",
+          "Mensa",
+          "€ 420,00",
+          "12/06/2026",
+          "In attesa",
+          "Fino a € 8.000",
+          "Sì",
+          "€ 420,00"
+        ],
+        [
+          "RS-26042",
+          "Trasporto",
+          "€ 360,00",
+          "13/06/2026",
+          "In attesa",
+          "Da € 8.001 a € 18.000",
+          "Sì",
+          "€ 360,00"
+        ],
+        [
+          "RS-26043",
+          "Mensa",
+          "€ 420,00",
+          "14/06/2026",
+          "Avviso emesso",
+          "Oltre € 18.000",
+          "No",
+          "€ 420,00"
+        ],
+        [
+          "RS-26044",
+          "Trasporto",
+          "€ 360,00",
+          "15/06/2026",
+          "Avviso emesso",
+          "Fino a € 8.000",
+          "Sì",
+          "€ 360,00"
+        ],
+        [
+          "RS-26045",
+          "Mensa",
+          "€ 420,00",
+          "16/06/2026",
+          "Pagato",
+          "Da € 8.001 a € 18.000",
+          "Sì",
+          "€ 420,00"
+        ],
+        [
+          "RS-26046",
+          "Trasporto",
+          "€ 360,00",
+          "17/06/2026",
+          "Pagato",
+          "Oltre € 18.000",
+          "No",
+          "€ 360,00"
+        ],
+        [
+          "RS-26047",
+          "Mensa",
+          "€ 420,00",
+          "18/06/2026",
+          "Da sollecitare",
+          "Fino a € 8.000",
+          "Sì",
+          "€ 420,00"
+        ],
+        [
+          "RS-26048",
+          "Trasporto",
+          "€ 360,00",
+          "19/06/2026",
+          "Pagato",
+          "ISEE non dichiarato",
+          "No",
+          "€ 360,00"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio",
+        "Importo accertato",
+        "Data accertamento",
+        "Stato pagamento"
+      ],
+      "files": [
+        "export"
+      ]
+    },
+    {
+      "id": "modelli",
+      "title": "Modelli di istanza e sollecito",
+      "description": "Modelli compilabili con dati fittizi per avviare una richiesta e predisporre un sollecito di pagamento.",
+      "metrics": [
+        {
+          "label": "Modelli disponibili",
+          "value": "2"
+        },
+        {
+          "label": "Richieste mensa",
+          "value": "4"
+        },
+        {
+          "label": "Richieste trasporto",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Tipo modello",
+        "Destinatario",
+        "Oggetto",
+        "Riferimento pratica",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Istanza",
+          "Ufficio Servizi Scolastici Lumo",
+          "Richiesta di iscrizione al servizio mensa",
+          "RS-26049",
+          "Bozza"
+        ],
+        [
+          "Istanza",
+          "Ufficio Servizi Scolastici Lumo",
+          "Richiesta di iscrizione al trasporto scolastico",
+          "RS-26050",
+          "Bozza"
+        ],
+        [
+          "Istanza",
+          "Ufficio Servizi Scolastici Lumo",
+          "Richiesta mensa con tariffa agevolata",
+          "RS-26051",
+          "Bozza"
+        ],
+        [
+          "Istanza",
+          "Ufficio Servizi Scolastici Lumo",
+          "Richiesta trasporto con tariffa secondo figlio",
+          "RS-26052",
+          "Bozza"
+        ],
+        [
+          "Sollecito",
+          "Ufficio Entrate Scolastiche Vela",
+          "Sollecito pagamento mensa",
+          "RS-26043",
+          "Da predisporre"
+        ],
+        [
+          "Sollecito",
+          "Ufficio Entrate Scolastiche Vela",
+          "Sollecito pagamento trasporto",
+          "RS-26044",
+          "Da predisporre"
+        ],
+        [
+          "Sollecito",
+          "Ufficio Entrate Scolastiche Vela",
+          "Sollecito pagamento mensa",
+          "RS-26047",
+          "Da predisporre"
+        ],
+        [
+          "Sollecito",
+          "Ufficio Entrate Scolastiche Vela",
+          "Sollecito pagamento trasporto",
+          "RS-26042",
+          "Da predisporre"
+        ]
+      ],
+      "form": [
+        "Tipo modello",
+        "Destinatario",
+        "Oggetto",
+        "Riferimento pratica",
+        "Stato"
+      ],
+      "files": [
+        "export"
+      ]
+    },
+    {
+      "id": "istanze-mensa",
+      "title": "Istanze di mensa",
+      "description": "Registro delle richieste di iscrizione al servizio mensa, con dati di esempio e stato di lavorazione.",
+      "metrics": [
+        {
+          "label": "Istanze registrate",
+          "value": "6"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        },
+        {
+          "label": "Accolte",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero istanza",
+        "Richiedente",
+        "Servizio",
+        "Data richiesta",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IM-26001",
+          "Famiglia Riva",
+          "Mensa",
+          "10/06/2026",
+          "Da verificare"
+        ],
+        [
+          "IM-26002",
+          "Famiglia Neri",
+          "Mensa",
+          "11/06/2026",
+          "In integrazione"
+        ],
+        [
+          "IM-26003",
+          "Famiglia Serra",
+          "Mensa",
+          "12/06/2026",
+          "Accolta"
+        ],
+        [
+          "IM-26004",
+          "Famiglia Galli",
+          "Mensa",
+          "13/06/2026",
+          "Da verificare"
+        ],
+        [
+          "IM-26005",
+          "Famiglia Conti",
+          "Mensa",
+          "14/06/2026",
+          "Accolta"
+        ],
+        [
+          "IM-26006",
+          "Famiglia Bassi",
+          "Mensa",
+          "15/06/2026",
+          "In integrazione"
+        ]
+      ],
+      "form": [
+        "Numero istanza",
+        "Richiedente",
+        "Servizio",
+        "Data richiesta",
+        "Stato"
+      ],
+      "files": [
+        "export"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "petrolio",
+    "fonts": "alta-leggibilita"
+  },
+  "custom": [
+    {
+      "name": "PannelloComplessivo",
+      "title": "Pannello di controllo complessivo",
+      "description": "Indicatori e sintesi aggiornati dai dati delle quattro pagine.",
+      "role": "section",
+      "pageId": "richieste",
+      "position": "top"
+    },
+    {
+      "name": "IndicatoriAccertamenti",
+      "title": "Indicatori aggiornati dai dati",
+      "description": "Riepilogo dinamico degli accertamenti non pagati per servizio e indicatori di agevolazione e incasso.",
+      "role": "section",
+      "pageId": "accertamenti-pagamenti",
+      "position": "top"
+    }
+  ]
+}
